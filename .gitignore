@@ -37,3 +37,9 @@ streamlit.log
 .codegraph
 /docs/superpowers
 .understand-anything
+
+# Deployment secrets (keep the .example files, ignore the real ones)
+/deploy/.htpasswd
+/deploy/.env
+/deploy/cloudflared/*.json
+/deploy/cloudflared/config.yml
